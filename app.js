@@ -685,4 +685,4 @@ $("importProject").addEventListener("change", (event) => {
 renderSceneList();
 drawScene(0);
 renderProjects();
-setStatus("Create scenes and add pictures to make an animated
+setStatus("Create scenes and add pictures to make an animated  video.");
