@@ -1,0 +1,10 @@
+{
+  "name": "WonderKids AI Studio",
+  "short_name": "WonderKids",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f7f5ff",
+  "theme_color": "#7158c8",
+  "description": "A personal story and kids video creation studio",
+  "icons": []
+}
