@@ -1,30 +1,42 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#7158c8">
+
 <title>WonderKids AI Studio</title>
+
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
 <header class="top">
   <div class="brand">
     <div class="mascot">🐿️</div>
-    <div><b>WonderKids</b><small>AI STUDIO</small></div>
+    <div>
+      <b>WonderKids</b>
+      <small>AI STUDIO</small>
+    </div>
   </div>
-  <button id="installBtn" class="ghost" hidden>＋ Install app</button>
+
+  <button id="installBtn" class="ghost" hidden>
+    ＋ Install app
+  </button>
 </header>
 
 <main>
+
 <section class="hero">
   <div>
     <span class="eyebrow">YOUR LITTLE STORY FACTORY</span>
     <h1>Big ideas.<br><em>Little adventures.</em></h1>
     <p>Create playful stories, picture scenes, voiceovers and videos for curious kids.</p>
   </div>
+
   <div class="heroArt">🌳<span>🐿️</span>✨</div>
 </section>
 
@@ -36,14 +48,21 @@
   <button class="tab" data-tab="projects">📚 Projects</button>
 </nav>
 
+<!-- STORY SECTION -->
 <section id="story" class="page active">
+
   <div class="sectionTitle">
-    <div><span class="eyebrow">STEP 01</span><h2>Dream up a story</h2></div>
+    <div>
+      <span class="eyebrow">STEP 01</span>
+      <h2>Dream up a story</h2>
+    </div>
     <span class="pill">Story writer</span>
   </div>
 
   <label>Story title
-    <input id="title" value="Ruby and the Magical Acorn" maxlength="80">
+    <input id="title"
+      value="Ruby and the Magical Acorn"
+      maxlength="80">
   </label>
 
   <label>Age group
@@ -55,41 +74,81 @@
   </label>
 
   <label>Story idea
-    <textarea id="idea" rows="4" placeholder="A little squirrel discovers a mysterious acorn..."></textarea>
+    <textarea id="idea" rows="4"
+      placeholder="A little squirrel discovers a mysterious acorn..."></textarea>
   </label>
 
   <div class="quickIdeas">
-    <button class="chip" data-idea="A shy little rabbit learns how to make a new friend.">🐰 Friendship</button>
-    <button class="chip" data-idea="A curious star visits Earth and discovers kindness.">⭐ Kindness</button>
-    <button class="chip" data-idea="A young turtle learns to keep trying during a race.">🐢 Never give up</button>
+    <button class="chip"
+      data-idea="A shy little rabbit learns how to make a new friend.">
+      🐰 Friendship
+    </button>
+
+    <button class="chip"
+      data-idea="A curious star visits Earth and discovers kindness.">
+      ⭐ Kindness
+    </button>
+
+    <button class="chip"
+      data-idea="A young turtle learns to keep trying during a race.">
+      🐢 Never give up
+    </button>
   </div>
 
-  <button id="generateStory" class="primary full">✨ Create my story</button>
+  <button id="generateStory" class="primary full">
+    ✨ Create my story
+  </button>
 
-  <p class="muted tiny">Story creation runs on your device using a guided story template.</p>
+  <p class="muted tiny">
+    Story creation runs on your device using a guided story template.
+  </p>
 
   <label>Your story
-    <textarea id="storyText" rows="8" placeholder="Your finished story will appear here."></textarea>
+    <textarea id="storyText" rows="8"
+      placeholder="Your finished story will appear here."></textarea>
   </label>
 
-  <button id="makeScenes" class="secondary full">Turn story into scenes →</button>
+  <button id="makeScenes" class="secondary full">
+    Turn story into scenes →
+  </button>
+
 </section>
 
+<!-- SCENES SECTION -->
 <section id="scenes" class="page">
+
   <div class="sectionTitle">
-    <div><span class="eyebrow">STEP 02</span><h2>Build your scenes</h2></div>
+    <div>
+      <span class="eyebrow">STEP 02</span>
+      <h2>Build your scenes</h2>
+    </div>
     <span id="sceneCount" class="pill">0 scenes</span>
   </div>
-  <p class="muted">Add a picture to each scene, write a visual prompt, and arrange your storyboard.</p>
+
+  <p class="muted">
+    Add a picture to each scene, write a visual prompt, and arrange your storyboard.
+  </p>
+
   <div id="sceneList" class="sceneList">
-    <div class="empty">Your storyboard is waiting for its first scene.</div>
+    <div class="empty">
+      Your storyboard is waiting for its first scene.
+    </div>
   </div>
-  <button id="addScene" class="secondary full">＋ Add another scene</button>
+
+  <button id="addScene" class="secondary full">
+    ＋ Add another scene
+  </button>
+
 </section>
 
+<!-- VOICE SECTION -->
 <section id="voice" class="page">
+
   <div class="sectionTitle">
-    <div><span class="eyebrow">STEP 03</span><h2>Give it a voice</h2></div>
+    <div>
+      <span class="eyebrow">STEP 03</span>
+      <h2>Give it a voice</h2>
+    </div>
     <span class="pill">Voice studio</span>
   </div>
 
@@ -100,29 +159,55 @@
   </label>
 
   <div class="two">
-    <label>Speed<input id="rate" type="range" min=".7" max="1.3" step=".1" value=".9"></label>
-    <label>Pitch<input id="pitch" type="range" min=".7" max="1.5" step=".1" value="1.1"></label>
+    <label>
+      Speed
+      <input id="rate" type="range"
+        min=".7" max="1.3" step=".1" value=".9">
+    </label>
+
+    <label>
+      Pitch
+      <input id="pitch" type="range"
+        min=".7" max="1.5" step=".1" value="1.1">
+    </label>
   </div>
 
   <label>Narration
-    <textarea id="narration" rows="7" placeholder="Your narration will appear here."></textarea>
+    <textarea id="narration" rows="7"
+      placeholder="Your narration will appear here."></textarea>
   </label>
 
   <div class="two">
-    <button id="speak" class="primary">▶ Play voice</button>
-    <button id="stopVoice" class="secondary">■ Stop</button>
+    <button id="speak" class="primary">
+      ▶ Play voice
+    </button>
+
+    <button id="stopVoice" class="secondary">
+      ■ Stop
+    </button>
   </div>
-  <div class="notice">Uses the speech voices available on your device.</div>
+
+  <div class="notice">
+    Uses the speech voices available on your device.
+  </div>
+
 </section>
 
+<!-- VIDEO SECTION -->
 <section id="video" class="page">
+
   <div class="sectionTitle">
-    <div><span class="eyebrow">STEP 04</span><h2>Make your video</h2></div>
+    <div>
+      <span class="eyebrow">STEP 04</span>
+      <h2>Make your video</h2>
+    </div>
     <span class="pill">Video maker</span>
   </div>
 
   <div class="previewWrap">
-    <canvas id="videoCanvas" width="1280" height="720"></canvas>
+    <canvas id="videoCanvas"
+      width="1280" height="720">
+    </canvas>
   </div>
 
   <label>Seconds per scene
@@ -139,40 +224,74 @@
     Add a gentle generated background tune
   </label>
 
-  <button id="previewVideo" class="secondary full">▶ Preview slideshow</button>
-  <button id="exportVideo" class="primary full">⬇ Export video (WebM)</button>
-  <p id="exportStatus" class="muted tiny">Add scenes and pictures to create a slideshow video.</p>
+  <button id="previewVideo" class="secondary full">
+    ▶ Preview slideshow
+  </button>
+
+  <button id="exportVideo" class="primary full">
+    ⬇ Export video (WebM)
+  </button>
+
+  <p id="exportStatus" class="muted tiny">
+    Add scenes and pictures to create a slideshow video.
+  </p>
 
   <div class="notice">
     This version exports a slideshow with captions and optional synthesized background tones. Full AI animation requires an external AI service.
   </div>
+
 </section>
 
+<!-- PROJECTS SECTION -->
 <section id="projects" class="page">
+
   <div class="sectionTitle">
-    <div><span class="eyebrow">YOUR WORKSPACE</span><h2>My projects</h2></div>
+    <div>
+      <span class="eyebrow">YOUR WORKSPACE</span>
+      <h2>My projects</h2>
+    </div>
     <span class="pill">Saved on device</span>
   </div>
 
-  <p class="muted">Projects are saved locally in this browser.</p>
+  <p class="muted">
+    Projects are saved locally in this browser.
+  </p>
 
   <div class="two">
-    <button id="saveProject" class="primary">Save project</button>
-    <button id="newProject" class="secondary">New project</button>
+    <button id="saveProject" class="primary">
+      Save project
+    </button>
+
+    <button id="newProject" class="secondary">
+      New project
+    </button>
   </div>
 
   <div id="projectList" class="projectList"></div>
-  <button id="exportProject" class="secondary full">Export project backup (JSON)</button>
 
-  <label class="uploadBackup">Import project backup
-    <input type="file" id="importProject" accept="application/json">
+  <button id="exportProject" class="secondary full">
+    Export project backup (JSON)
+  </button>
+
+  <label class="uploadBackup">
+    Import project backup
+    <input type="file" id="importProject"
+      accept="application/json">
   </label>
+
 </section>
+
 </main>
 
-<footer>Made with imagination 💜 · WonderKids AI Studio</footer>
+<footer>
+  Made with imagination 💜 · WonderKids AI Studio
+</footer>
+
 <div id="toast" role="status" class="toast"></div>
 
-<script src="app.js"></script>
+<!-- Updated JavaScript version -->
+<script src="app.js?v=2"></script>
+
 </body>
 </html>
+
